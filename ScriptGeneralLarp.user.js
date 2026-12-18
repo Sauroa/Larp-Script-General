@@ -1,14 +1,13 @@
 // ==UserScript==
 // @name         Script General Larp
-// @namespace    https://tampermonkey.net/
-// @version      1.3
-// @description  Teclado numérico flotante con punto decimal y oculta elementos
-// @match        https://www.taquillasinh.com/*
-// @match        https://www.taquillasinh.com/*
-// @updateURL    https://TU-SERVIDOR-O-REPO/limpieza-menu.user.js
-// @downloadURL  https://TU-SERVIDOR-O-REPO/limpieza-menu.user.js
+// @namespace    https://github.com/Sauroa/Larp-Script-General
+// @version      1.0
+// @match        *://*/*
+// @updateURL    https://raw.githubusercontent.com/Sauroa/Larp-Script-General/main/ScriptGeneralLarp.user.js
+// @downloadURL  https://raw.githubusercontent.com/Sauroa/Larp-Script-General/main/ScriptGeneralLarp.user.js
 // @grant        none
 // ==/UserScript==
+
 (function () {
   "use strict";
 
